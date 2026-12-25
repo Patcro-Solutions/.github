@@ -1,8 +1,6 @@
 <div align="center">
 
-# Patcro Solutions
-
-**An AI-first initiative**
+![Patcro Solutions — An AI-first initiative, with Hugin](./banner.png)
 
 Small ideas. Simpler everyday life.
 
